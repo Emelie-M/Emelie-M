@@ -1,5 +1,5 @@
 # 💫 About Me:
-## Hi, im Emelie<br><br>- 🔭 Computer Science student at Vanier<br/><br><br>
+## Hi, im Em<br><br>- 🔭 Computer Science student at Vanier<br/><br><br>
 
 
 # 💻 Tech Stack:
@@ -8,9 +8,6 @@
 ![](https://github-readme-stats.vercel.app/api?username=Emelie-M&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Emelie-M&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Emelie-M&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Emelie-M&icon=7&color=5)](https://visitcount.itsvg.in)
